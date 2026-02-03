@@ -23,6 +23,24 @@
         .input-container input[type="text"] {
             width: 150px;
         }
+
+        /* Botón verde */
+        .btn-suma {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+
+        /* Botón rojo */
+        .btn-resta {
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
     </style>
 </head>
 <body>
@@ -41,8 +59,8 @@
                 <input type="text" id="num2">
             </div>
 
-            <input type="button" value="Calcular suma" onclick="calcularSuma()">
-            <input type="button" value="Calcular resta" onclick="calcularResta()">
+            <input type="button" value="Calcular suma" class="btn-suma" onclick="calcularSuma()">
+            <input type="button" value="Calcular resta" class="btn-resta" onclick="calcularResta()">
         </form>
 
         <div id="resultado"></div>
